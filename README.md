@@ -96,7 +96,7 @@
 ![CloudflareD1](https://img.shields.io/badge/CLOUDFLARE_D1-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![CloudflareR2](https://img.shields.io/badge/CLOUDFLARE_R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-###📝CMS
+### 📝CMS
 ![EmDashCMS](https://img.shields.io/badge/EMDASH%20CMS-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 ### ⚙️ DevOps, Hosting & Tools
